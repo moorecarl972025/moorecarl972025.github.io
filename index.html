@@ -1,0 +1,2160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 爬虫索引标签 -->
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>亲嘴后衣服全扔了_热门美剧抢先看</title>
+    <meta name="description" content="美剧天堂官网，专注高清美剧在线观看与热门美剧推介。平台汇聚科幻、悬疑、喜剧、爱情等多类型佳作，全网极速更新，搭配中英双语字幕与无广告流畅播放体验，营造剧迷每日追更的第一站。无论重温经典老剧还是尝鲜口碑新剧，即刻访问美剧天堂，开启你的专属美剧之旅吧！">
+    <meta name="keywords" content="美剧天堂官网,美剧在线观看,热门美剧推荐,高清美剧,双语字幕,美剧抢先看,科幻剧,悬疑剧">
+    <style>
+        /* ===== 全局变量 ===== */
+        :root {
+            --primary: #6C63FF;
+            --primary-light: #8B83FF;
+            --accent: #FF6B9D;
+            --bg-dark: #0D0F1A;
+            --bg-card: rgba(255, 255, 255, 0.05);
+            --text-main: #E8E8F0;
+            --text-light: #8A8A9A;
+            --radius-lg: 24px;
+            --radius-pill: 70px;
+            --shadow-hover: 0 14px 32px rgba(108, 99, 255, 0.2);
+            --transition: all 0.35s ease;
+            --nav-height: 70px;
+            --content-width: 1200px;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-main);
+            font-size: 17px;
+            line-height: 1.9;
+            overflow-x: hidden;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+        .container {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* 粒子背景 */
+        #particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: var(--primary);
+            opacity: 0.25;
+            animation: float 8s infinite ease-in-out;
+        }
+        .particle:nth-child(2n) {
+            background: var(--accent);
+        }
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0) scale(1);
+            }
+            50% {
+                transform: translateY(-20px) scale(1.1);
+            }
+        }
+        /* 通用模块 */
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-header h2 {
+            font-size: 38px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+        .section-header .subtitle {
+            color: var(--text-light);
+            margin-top: 10px;
+            font-size: 15px;
+        }
+        /* ===== 导航栏 ===== */
+        .site-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(13, 15, 26, 0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .nav-inner {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: var(--nav-height);
+            padding: 0 20px;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            height: 42px;
+        }
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            stroke: #fff;
+            stroke-width: 2.2;
+            fill: none;
+        }
+        .logo-text {
+            margin-left: 12px;
+            font-size: 22px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            background: linear-gradient(to right, #fff, #C9C6FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 36px;
+        }
+        .nav-menu a {
+            color: var(--text-light);
+            font-size: 15px;
+            transition: var(--transition);
+            position: relative;
+        }
+        .nav-menu a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: #fff;
+        }
+        .nav-menu a:hover::after,
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+        /* ===== Banner ===== */
+        .hero {
+            min-height: 600px;
+            height: 65vh;
+            background: linear-gradient(135deg, #0D0F1A 0%, #1A1740 45%, #2E1A3A 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+        .hero-bg-glow {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: rgba(108, 99, 255, 0.25);
+            filter: blur(100px);
+            top: -100px;
+            right: -50px;
+            animation: glow 5s ease-in-out infinite alternate;
+        }
+        .hero-bg-glow2 {
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: rgba(255, 107, 157, 0.15);
+            filter: blur(80px);
+            bottom: -50px;
+            left: 30%;
+            animation: glow 7s ease-in-out infinite alternate-reverse;
+        }
+        @keyframes glow {
+            0% {
+                transform: scale(1) rotate(0deg);
+                opacity: 0.8;
+            }
+            100% {
+                transform: scale(1.15) rotate(10deg);
+                opacity: 1;
+            }
+        }
+        .hero-content {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        .hero-left {
+            flex: 1;
+            min-width: 300px;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.92);
+            color: #2D2D3D;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 18px;
+        }
+        .hero-tag .arrow {
+            color: var(--primary);
+            margin-right: 4px;
+            font-weight: 800;
+        }
+        .hero h1 {
+            font-size: 46px;
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+        .hero-desc {
+            color: #B0B0C4;
+            font-size: 16px;
+            max-width: 460px;
+            margin-bottom: 24px;
+        }
+        .hero-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        .hero-tags span {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 13px;
+            color: #D5D5E5;
+            backdrop-filter: blur(4px);
+        }
+        .hero-btns {
+            display: flex;
+            gap: 16px;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(108, 99, 255, 0.4);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(108, 99, 255, 0.5);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            color: #C9C6FF;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 14px 32px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-3px);
+        }
+        /* Hero 右侧电脑窗口 */
+        .hero-right {
+            flex: 1;
+            min-width: 380px;
+            max-width: 520px;
+        }
+        .hero-window {
+            background: #151826;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+        }
+        .window-bar {
+            display: flex;
+            align-items: center;
+            padding: 10px 14px;
+            background: rgba(255, 255, 255, 0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            gap: 6px;
+        }
+        .window-bar .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+        .window-bar .dot-red {
+            background: #FF5F57;
+        }
+        .window-bar .dot-yellow {
+            background: #FEBC2E;
+        }
+        .window-bar .dot-green {
+            background: #28C840;
+        }
+        .window-bar .addr {
+            flex: 1;
+            margin-left: 10px;
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 6px;
+            font-size: 12px;
+            color: #888;
+            padding: 4px 10px;
+            text-align: center;
+        }
+        .window-body {
+            display: flex;
+            padding: 20px;
+            gap: 16px;
+            min-height: 200px;
+        }
+        .window-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+        }
+        .window-left .app-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+        .window-left .app-name {
+            font-size: 12px;
+            color: #aaa;
+            text-align: center;
+        }
+        .window-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .window-center svg {
+            width: 120px;
+            height: 120px;
+        }
+        .window-right {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 10px;
+            padding: 0 10px;
+        }
+        .data-row {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            color: #ccc;
+        }
+        .data-row .label {
+            color: #777;
+            font-size: 12px;
+        }
+        .data-row .value {
+            background: rgba(108, 99, 255, 0.2);
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+        /* ===== 核心优势 ===== */
+        .advantage-section {
+            padding: 90px 20px;
+            position: relative;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: var(--content-width);
+            margin: 0 auto;
+        }
+        .advantage-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.07);
+            border-radius: var(--radius-pill);
+            padding: 36px;
+            transition: var(--transition);
+            text-align: center;
+            backdrop-filter: blur(8px);
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(108, 99, 255, 0.4);
+        }
+        .advantage-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 18px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: #fff;
+            transition: var(--transition);
+        }
+        .advantage-card:nth-child(1) .advantage-icon {
+            background: linear-gradient(135deg, #6C63FF, #8B83FF);
+        }
+        .advantage-card:nth-child(2) .advantage-icon {
+            background: linear-gradient(135deg, #FF6B9D, #FFA07A);
+        }
+        .advantage-card:nth-child(3) .advantage-icon {
+            background: linear-gradient(135deg, #00C9A7, #4FE3C1);
+        }
+        .advantage-card:nth-child(4) .advantage-icon {
+            background: linear-gradient(135deg, #FFA726, #FFD54F);
+        }
+        .advantage-card:nth-child(5) .advantage-icon {
+            background: linear-gradient(135deg, #5C6BC0, #7986CB);
+        }
+        .advantage-card:nth-child(6) .advantage-icon {
+            background: linear-gradient(135deg, #26A69A, #4DB6AC);
+        }
+        .advantage-card h3 {
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+        .advantage-card p {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        /* ===== 精选视频 ===== */
+        .video-section {
+            padding: 80px 20px;
+            background: rgba(0, 0, 0, 0.2);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: var(--content-width);
+            margin: 0 auto;
+        }
+        .video-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(108, 99, 255, 0.4);
+            box-shadow: var(--shadow-hover);
+        }
+        .video-thumbnail {
+            height: 200px;
+            position: relative;
+            overflow: hidden;
+        }
+        .video-thumbnail .category {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(0, 0, 0, 0.55);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: #fff;
+            backdrop-filter: blur(4px);
+        }
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 20px;
+            backdrop-filter: blur(4px);
+            transition: var(--transition);
+        }
+        .video-card:hover .play-btn {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+        .video-duration {
+            position: absolute;
+            right: 12px;
+            bottom: 12px;
+            background: rgba(0, 0, 0, 0.65);
+            padding: 4px 12px;
+            border-radius: 16px;
+            font-size: 12px;
+            color: #eee;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 14px;
+        }
+        .video-meta span {
+            font-size: 13px;
+            color: #aaa;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .tag-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .tag {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 4px 12px;
+            border-radius: 14px;
+            font-size: 12px;
+            color: #aaa;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 14px;
+            font-size: 12px;
+        }
+        /* ===== 相关资讯 ===== */
+        .news-section {
+            padding: 80px 20px;
+        }
+        .section-title-line {
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            margin: 12px auto 40px;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: var(--content-width);
+            margin: 0 auto;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 260px;
+            transition: var(--transition);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(108, 99, 255, 0.3);
+        }
+        .news-date {
+            color: var(--primary-light);
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: #fff;
+            line-height: 1.4;
+            margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 48px;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.8;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-link {
+            margin-top: auto;
+            color: var(--primary-light);
+            font-size: 14px;
+            transition: var(--transition);
+            display: inline-block;
+        }
+        .news-link:hover {
+            color: #fff;
+            transform: translateX(4px);
+        }
+        /* ===== FAQ ===== */
+        .faq-section {
+            padding: 80px 20px;
+            background: rgba(0, 0, 0, 0.15);
+        }
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .faq-item {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: var(--radius-lg);
+            padding: 0;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            border-color: rgba(108, 99, 255, 0.3);
+            box-shadow: var(--shadow-hover);
+            transform: translateY(-2px);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 22px 24px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .faq-question i {
+            color: var(--primary);
+            font-size: 20px;
+            width: 24px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .faq-question h3 {
+            flex: 1;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--primary-light);
+        }
+        .faq-toggle {
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+            font-size: 18px;
+            transition: var(--transition);
+        }
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+            color: var(--primary);
+        }
+        .faq-answer {
+            padding: 0 24px 22px;
+            display: none;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 0;
+        }
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        .faq-answer ul {
+            padding: 16px 0 0 18px;
+            list-style: disc;
+        }
+        .faq-answer li {
+            margin-bottom: 10px;
+            font-size: 15px;
+            color: #C5C5DA;
+            line-height: 1.8;
+        }
+        /* ===== 评论模块 ===== */
+        .comment-section {
+            padding: 80px 20px;
+        }
+        .comment-layout {
+            max-width: var(--content-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 360px 1fr;
+            gap: 40px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: var(--radius-lg);
+            padding: 32px;
+        }
+        .comment-form-card {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            padding: 14px 18px;
+            color: #fff;
+            font-size: 15px;
+            margin-bottom: 16px;
+            outline: none;
+            transition: var(--transition);
+        }
+        .comment-form-card textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+        }
+        .submit-btn {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .submit-btn:hover {
+            background: var(--primary-light);
+            transform: translateY(-2px);
+        }
+        .comment-list-wrapper {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            height: 600px;
+            overflow-y: auto;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+        }
+        .comment-item {
+            margin-bottom: 20px;
+            padding: 18px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            transition: var(--transition);
+        }
+        .comment-item:hover {
+            border-color: rgba(108, 99, 255, 0.2);
+        }
+        .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .nickname {
+            font-size: 14px;
+            font-weight: 600;
+            color: #fff;
+            flex: 1;
+        }
+        .comment-date {
+            font-size: 12px;
+            color: #777;
+        }
+        .comment-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.07);
+            padding: 3px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            color: var(--primary-light);
+            margin-bottom: 8px;
+        }
+        .comment-text {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #D0D0E0;
+            margin-bottom: 12px;
+        }
+        .comment-actions {
+            display: flex;
+            gap: 18px;
+        }
+        .comment-actions span {
+            font-size: 13px;
+            color: #888;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .comment-actions span:hover {
+            color: var(--primary-light);
+        }
+        .load-more {
+            text-align: center;
+            padding: 12px 0 4px;
+            color: var(--text-light);
+            font-size: 14px;
+        }
+        /* ===== 页脚 ===== */
+        .site-footer {
+            background: rgba(0, 0, 0, 0.4);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .footer-inner {
+            max-width: var(--content-width);
+            margin: 0 auto;
+        }
+        .footer-inner p {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.9;
+        }
+        .footer-inner .copyright {
+            margin-top: 8px;
+            font-size: 13px;
+            color: #666;
+        }
+        /* ===== 响应式 ===== */
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding-top: 100px;
+                padding-bottom: 40px;
+            }
+            .hero-left {
+                min-width: auto;
+            }
+            .hero-right {
+                min-width: 320px;
+                width: 100%;
+            }
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 768px) {
+            body {
+                font-size: 16px;
+            }
+            .nav-menu {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+            .advantage-grid {
+                grid-template-columns: 1fr;
+            }
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero {
+                height: auto;
+                min-height: auto;
+                padding: 40px 0;
+            }
+            .hero-right {
+                min-width: auto;
+            }
+            .comment-layout {
+                padding: 16px;
+            }
+            .window-body {
+                flex-direction: column;
+            }
+        }
+        /* ===== 动画 ===== */
+        .fadeIn {
+            animation: fadeIn 0.8s ease-out;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* 滚动条 */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.02);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(108, 99, 255, 0.3);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(108, 99, 255, 0.5);
+        }
+        /* FAQ 动画 */
+        .faq-answer {
+            animation: fadeIn 0.3s ease;
+        }
+        /* 返回顶部 */
+        .back-top {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 44px;
+            height: 44px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 20px;
+            cursor: pointer;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(108, 99, 255, 0.3);
+        }
+        .back-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        .back-top:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(108, 99, 255, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <!-- 粒子背景 -->
+    <div id="particles"></div>
+    <!-- ===== 固定导航栏 ===== -->
+    <header class="site-header">
+        <div class="nav-inner">
+            <a href="/" class="logo">
+                <span class="logo-icon">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="9" y1="22" x2="15" y2="22"/><line x1="12" y1="18" x2="12" y2="22"/><polygon points="10,6 14,6 12,8 10,6" fill="currentColor"/></svg>
+                </span>
+                <span class="logo-text">美剧天堂</span>
+            </a>
+            <nav class="nav-menu">
+                <a href="#hero" class="active">首页</a>
+                <a href="#section-advantage">核心优势</a>
+                <a href="#section-video">精选视频</a>
+                <a href="#section-news">相关资讯</a>
+                <a href="#section-faq">常见问题</a>
+                <a href="#section-comment">留言评论</a>
+            </nav>
+        </div>
+    </header>
+    <!-- ===== 首屏 Banner ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="hero-bg-glow2"></div>
+        <div class="hero-content">
+            <div class="hero-left fadeIn">
+                <div class="hero-tag"><span class="arrow">→</span> 2026全新美剧季火热上线</div>
+                <h1>美剧天堂<br>你的专属追剧驿站</h1>
+                <p class="hero-desc">精彩美剧一网打尽，从此告别片荒焦虑。高清流畅播放，中英双语字幕，畅享无广告观影体验。</p>
+                <div class="hero-tags">
+                    <span>高分热剧</span>
+                    <span>独家首播</span>
+                    <span>双语字幕</span>
+                    <span>极速播放</span>
+                </div>
+                <div class="hero-btns">
+                    <a href="#section-video" class="btn-primary">立即观影</a>
+                    <a href="#section-advantage" class="btn-secondary">了解更多</a>
+                </div>
+            </div>
+            <div class="hero-right fadeIn" style="animation-delay:0.2s;">
+                <div class="hero-window">
+                    <div class="window-bar">
+                        <span class="dot dot-red"></span>
+                        <span class="dot dot-yellow"></span>
+                        <span class="dot dot-green"></span>
+                        <span class="addr">https://www.meijutt.com</span>
+                    </div>
+                    <div class="window-body">
+                        <div class="window-left">
+                            <div class="app-icon">🎬</div>
+                            <div class="app-name">美剧天堂</div>
+                        </div>
+                        <div class="window-center">
+                            <svg viewBox="0 0 120 120">
+                                <defs>
+                                    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#6C63FF"/>
+                                        <stop offset="100%" stop-color="#FF6B9D"/>
+                                    </linearGradient>
+                                </defs>
+                                <circle cx="60" cy="60" r="50" stroke="rgba(255,255,255,0.1)" stroke-width="10" fill="none"/>
+                                <circle cx="60" cy="60" r="50" stroke="url(#ringGrad)" stroke-width="10" fill="none" stroke-dasharray="314.16" stroke-dashoffset="78.54" stroke-linecap="round"/>
+                                <text x="60" y="56" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">75%</text>
+                                <text x="60" y="76" text-anchor="middle" fill="#888" font-size="10">本周更新</text>
+                            </svg>
+                        </div>
+                        <div class="window-right">
+                            <div class="data-row"><span class="label">今日</span><span class="value">12部</span></div>
+                            <div class="data-row"><span class="label">总库</span><span class="value">1526部</span></div>
+                            <div class="data-row"><span class="label">高清</span><span class="value">99%</span></div>
+                            <div class="data-row"><span class="label">推荐</span><span class="value">8部</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 核心优势模块 ===== -->
+    <section class="advantage-section" id="section-advantage">
+        <div class="container">
+            <div class="section-header">
+                <h2>为什么选择美剧天堂？</h2>
+                <p class="subtitle">六大优势，带你轻松畅享每一帧精彩</p>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">⚡</div>
+                    <h3>极速更新</h3>
+                    <p>热门美剧上线当天即同步中文字幕，不用漫长等待，第一时间就能看到新鲜出炉的剧集。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🎨</div>
+                    <h3>高清画质</h3>
+                    <p>支持720p/1080p/4K多档画质自由选择，每一个细节都清晰可见，给眼睛极致享受。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">💬</div>
+                    <h3>双语字幕</h3>
+                    <p>中英双语字幕随意切换，看剧同时轻松学英语，追剧学习两不误的快乐体验。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">📱</div>
+                    <h3>全端同步</h3>
+                    <p>电脑、手机、平板多端无缝续播，随时随地继续你的追剧进度，不会错过任何一帧。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🛡️</div>
+                    <h3>零广告干扰</h3>
+                    <p>无弹窗、无贴片广告，纯粹的观影界面，让你彻底沉浸到剧情世界中不被打扰。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🤖</div>
+                    <h3>智能推荐</h3>
+                    <p>基于你的观看记录，AI精准推荐对味好剧，每次打开都有新的惊喜等着你。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 精选视频模块 ===== -->
+    <section class="video-section" id="section-video">
+        <div class="container">
+            <div class="section-header">
+                <h2>本周<span style="color: var(--primary-light);">精选</span>剧集</h2>
+                <p class="subtitle">热播高分美剧，点击即可开始观看</p>
+            </div>
+            <div class="video-grid">
+                <!-- 卡片1 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #1a1a2e, #16213e);">
+                        <div class="category"><span>🎬</span> 科幻</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">60分钟</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《最后生还者》第二季</h3>
+                        <p class="video-desc">末日世界的幸存者乔尔与艾莉继续这趟充满危机的旅程，真相与抉择交织。</p>
+                        <div class="video-meta">
+                            <span>👁 3.2万</span>
+                            <span>👍 8642</span>
+                        </div>
+                        <div class="tag-group">
+                            <span class="tag-video">HBO Max</span>
+                            <span class="tag">末日废土</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片2 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #2d1b4e, #1a0f2e);">
+                        <div class="category"><span>🔥</span> 奇幻</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">55分钟</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《龙之家族》第三季</h3>
+                        <p class="video-desc">血龙狂舞继续燃烧，坦格利安家族的内战彻底撕裂维斯特洛大陆！</p>
+                        <div class="video-meta">
+                            <span>👁 5.6万</span>
+                            <span>👍 1.2万</span>
+                        </div>
+                        <div class="tag-group">
+                            <span class="tag-video">HBO</span>
+                            <span class="tag">史诗</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片3 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #1e3a2f, #0f1f18);">
+                        <div class="category"><span>🔍</span> 悬疑</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">48分钟</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《真探》第四季存在</h3>
+                        <p class="video-desc">阿拉斯加极夜的沉寂被一桩离奇失踪案打破，两名女警探深入冰封真相。</p>
+                        <div class="video-meta">
+                            <span>👁 2.1万</span>
+                            <span>👍 5834</span>
+                        </div>
+                        <div class="tag-group">
+                            <span class="tag-video">Paramount+</span>
+                            <span class="tag">烧脑</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片4 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #3e1f1f, #2a1414);">
+                        <div class="category"><span>😄</span> 喜剧</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">30分钟</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《公寓大楼里的谋杀案》</h3>
+                        <p class="video-desc">三个热爱罪案播客的邻居联手调查公寓中的死亡事件，笑料百出。</p>
+                        <div class="video-meta">
+                            <span>👁 1.8万</span>
+                            <span>👍 4521</span>
+                        </div>
+                        <div class="tag-group">
+                            <span class="tag-video">Hulu</span>
+                            <span class="tag">喜剧+悬疑</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片5 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #0f3a3a, #072222);">
+                        <div class="category"><span>🌋</span> 惊悚</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">52分钟</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《黄石》第五季下半程</h3>
+                        <p class="video-desc">达顿家族在蒙大拿的边疆史诗迎来最终章，权力与背叛生死一战。</p>
+                        <div class="video-meta">
+                            <span>👁 2.7万</span>
+                            <span>👍 7910</span>
+                        </div>
+                        <div class="tag-group">
+                            <span class="tag-video">Peacock</span>
+                            <span class="tag">西部</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 卡片6 -->
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg, #2e1a3a, #1a0f2e);">
+                        <div class="category"><span>❤️</span> 爱情</div>
+                        <div class="play-btn">▶</div>
+                        <div class="video-duration">42分钟</div>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">《布里奇顿》第四季</h3>
+                        <p class="video-desc">摄政时期伦敦的社交季又开始了，这次的主角是子爵！浪漫与幽默交织。</p>
+                        <div class="video-meta">
+                            <span>👁 4.3万</span>
+                            <span>👍 1.5万</span>
+                        </div>
+                        <div class="tag-group">
+                            <span class="tag-video">Netflix</span>
+                            <span class="tag">年代感</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 相关资讯模块 ===== -->
+    <section class="news-section" id="section-news">
+        <div class="container">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p class="subtitle">美剧行业动态、幕后花絮与深度报道</p>
+                <div class="section-title-line"></div>
+            </div>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-date">2026-03-18</div>
+                    <h3 class="news-title">《最后生还者》第二季曝新预告 评分创系列新高</h3>
+                    <p class="news-excerpt">HBO近日发布了《最后生还者》第二季的官方预告片，画面质感与剧情张力获得观众一致好评，目前口碑已超越第一季...</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-03-12</div>
+                    <h3 class="news-title">《龙之家族》第三季宣布杀青 预计六月开播</h3>
+                    <p class="news-excerpt">HBO确认《龙之家族》第三季已完成拍摄，目前进入后期制作阶段，预计将于今年六月首播，粉丝期待值再创新高...</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-02-28</div>
+                    <h3 class="news-title">Netflix调整策略 多部热门美剧将采用周更模式</h3>
+                    <p class="news-excerpt">Netflix宣布改变传统的整季上线模式，对头部剧集采用每周更新的策略，以延长讨论热度和社区活跃度...</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-02-15</div>
+                    <h3 class="news-title">2026年艾美奖入围名单公布 多部口碑神剧在列</h3>
+                    <p class="news-excerpt">第78届艾美奖入围名单于本周正式公布，多部口碑剧集获得多项提名，竞争异常激烈，颁奖典礼将于9月举行...</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-30</div>
+                    <h3 class="news-title">经典美剧《老友记》推出AI高清重制版</h3>
+                    <p class="news-excerpt">华纳兄弟宣布将使用AI技术对《老友记》全十季进行高清重制，画面细节将大幅提升，预计明年春天上线流媒体...</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-18</div>
+                    <h3 class="news-title">HBO宣布《继承之战》导演将执导新科幻美剧</h3>
+                    <p class="news-excerpt">艾美奖获奖导演马克·米罗将联手HBO打造一部全新的科幻剧集，预算创下电视台历史新高，引发行业广泛关注...</p>
+                    <a href="#" class="news-link">查看详情 →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 常见问题FAQ ===== -->
+    <section class="faq-section" id="section-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>常见问题</h2>
+                <p class="subtitle">关于美剧与美剧天堂的疑问，这里都有答案</p>
+            </div>
+            <div class="faq-list">
+                <!-- FAQ 1 -->
+                <div class="faq-item active">
+                    <div class="faq-question" data-index="0">
+                        <i class="fas fa-film"></i>
+                        <h3>美剧通常为什么每周只更新一集？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>美剧采用"边拍边播"模式，制作团队根据前几集观众反馈不断调整后续剧本走向，每周更新留出修改时间。</li>
+                            <li>商业上，周更可以维持话题热度，让一部剧在社交媒体上持续被讨论数月，增强观众粘性。</li>
+                            <li>美剧的一季通常只有10-24集，单集制作成本极高（以《权力的游戏》为例，单集成本约1500万美元），需要精雕细琢。</li>
+                            <li>订阅平台通过周更模式降低用户"看完即退订"的流失率，稳定平台活跃度。</li>
+                            <li>受传统电视模式影响，美国观众长期养成了每周固定时间收看的习惯，这种模式已成为行业惯例。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question" data-index="1">
+                        <i class="fas fa-pause-circle"></i>
+                        <h3>为什么美剧会有"季中休息"？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>季中休息通常安排在12月到1月，因为美国圣诞和新年假期期间收视率会大幅下降，电视台暂停播出来避免浪费优质内容。</li>
+                            <li>制作团队利用这段"冬歇期"加紧拍摄后续剧集，确保剩余集数如期完成和上线。</li>
+                            <li>冬季是各种颁奖礼（金球奖、艾美奖）的密集期，电视台用旧剧填补时段，将新剧留到颁奖礼结束后的黄金档期。</li>
+                            <li>季中休息也能延长一部剧的整体生命周期，为制作方争取更多时间评估表现和制定后续计划。</li>
+                            <li>观众在这段时间会转向综艺或真人秀，电视台顺势推出节日特别节目，形成差异化竞争的收视策略。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question" data-index="2">
+                        <i class="fas fa-globe"></i>
+                        <h3>美剧和英剧在制作模式上有哪些核心区别？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>美剧通常一季22集（网络流媒体多为8-10集），英剧则更为短小精悍，经典英剧一季仅6-8集十分常见。</li>
+                            <li>美剧以商业化和娱乐性为导向，注重戏剧冲突与节奏；英剧更偏作者表达，叙事风格沉稳内敛，强调文学性与社会观察。</li>
+                            <li>美剧的"边写边拍"模式使剧情可被观众反馈影响，英剧则通常完整剧本定稿后再开拍，故事结构更加严密。</li>
+                            <li>资金规模上美剧普遍大得多，大场面和特效堆叠；英剧倾向于精良的剧本和表演，制作风格更简练自然。</li>
+                            <li>版权布局差异明显：美剧流行全球发行和翻拍授权，英剧则常被改编成美剧（如《办公室》《路德》）而非直接输出。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question" data-index="3">
+                        <i class="fas fa-trash-alt"></i>
+                        <h3>为什么很多优质美剧会被取消续订？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>电视台的决策核心是商业回报：一旦收视率持续下滑或流媒体播放量未达内部KPI，即便剧集口碑再好也会被取消。</li>
+                            <li>制作成本暴涨让老牌剧集面临巨大压力——演员涨薪、特效预算增加使边际利润被压缩，资方必须重新评估投入产出比。</li>
+                            <li>版权和平台战略调整：当剧集所属工作室被收购或管理层更替后，新领导往往会裁掉"不符合未来方向"的项目。</li>
+                            <li>演员合同到期且续约谈不拢，如果核心角色无法延续，制片方宁可果断终止整部剧而不是冒险换人。</li>
+                            <li>原创内容需求井喷的当下，平台将资金倾斜到更有爆款相的新IP，老剧即便稳健但缺少增长想象力就会被战略性弃用。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <div class="faq-question" data-index="4">
+                        <i class="fas fa-question-circle"></i>
+                        <h3>美剧的"开放式结局"是创作策略还是无奈选择？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>很多美剧采用"开放式结局"是为了留出续订空间，因为制作方在创作时并不知道是否有下一季，需要让故事既能收尾也能延展。</li>
+                            <li>编剧团队常会主动设计开放式收束，以激发观众讨论和二次创作，本质上是一种低成本的话题营销策略。</li>
+                            <li>部分剧集被临时取消导致原本预留的悬念无法展开，这种开放式结局是被迫将各种叙事线仓促收拢的结果。</li>
+                            <li>流媒体平台激增后，创作者越来越倾向用开放式结局暗示"连续剧宇宙"的可能性，为将来的前传/衍生剧埋下火种。</li>
+                            <li>从艺术表达角度看，留白本身是一种美学追求，某些剧集通过开放式结局传达生活没有绝对答案的哲学态度。</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <div class="faq-question" data-index="5">
+                        <i class="fas fa-bolt"></i>
+                        <h3>为什么美剧普遍比国产剧节奏更快？</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>美剧按"集"而不是"分钟"来创作故事，每集末尾需制造悬念钩子（B故事线），迫使编剧高度压缩叙事效率。</li>
+                            <li>美剧行业协会的编剧体系非常成熟，信奉"三分钟一个小高潮、七分钟一次反转"的叙事法则，严格遵循观众注意力曲线。</li>
+                            <li>美剧制作方对试播集（Pilot）极其重视，如果第一集不能抓牢观众，整部剧就可能被砍掉，所以节奏必须快。</li>
+                            <li>现代流媒体（Netflix/Apple TV+）更是将"刷剧"习惯纳入考量，用紧密的戏剧节奏让观众自动播放下一集，停不下来。</li>
+                            <li>文化差异也起作用：欧美观众习惯于开局即扣题的叙事，而国产剧往往用大量的篇幅铺陈人物、关系和世界观。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 评论留言模块 ===== -->
+    <section class="comment-section" id="section-comment">
+        <div class="container">
+            <div class="section-header">
+                <h2>留言评论</h2>
+                <p class="subtitle">说出你的追剧心声，和其他剧迷一起交流</p>
+                <div class="section-title-line"></div>
+            </div>
+            <div class="comment-layout">
+                <!-- 左侧表单 -->
+                <div class="comment-form-card">
+                    <input type="text" placeholder="你的昵称" maxlength="20">
+                    <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                    <button class="submit-btn"><span>↑</span> 发布留言</button>
+                </div>
+                <!-- 右侧评论列表 -->
+                <div class="comment-list-wrapper">
+                    <!-- 评论条目（按时间降序排列） -->
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">追</div>
+                            <span class="nickname">追剧小达人</span>
+                            <span class="comment-date">2026-03-25 18:32</span>
+                        </div>
+                        <span class="comment-tag">催更</span>
+                        <p class="comment-text">《最后生还者》第二季什么时候能看完啊？每周期待的心情太折磨人了！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 328</span><span>💬 12</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">老</div>
+                            <span class="nickname">老剧迷</span>
+                            <span class="comment-date">2026-03-25 16:05</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">画质是真的顶，4K HDR看起来比某些平台的自制还要清晰不少！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 456</span><span>💬 8</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">星</div>
+                            <span class="nickname">星星眼</span>
+                            <span class="comment-date">2026-03-25 10:18</span>
+                        </div>
+                        <span class="comment-tag">热议</span>
+                        <p class="comment-text">《龙之家族》第三季的选角也太会了吧，黑党女王气质这块拿捏得死死的！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 892</span><span>💬 31</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">影</div>
+                            <span class="nickname">影像猎人</span>
+                            <span class="comment-date">2026-03-24 23:47</span>
+                        </div>
+                        <span class="comment-tag">理性</span>
+                        <p class="comment-text">希望平台能增加更多经典老剧的蓝光修复版，想重温那些年的神作。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 204</span><span>💬 9</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">栗</div>
+                            <span class="nickname">栗子酱</span>
+                            <span class="comment-date">2026-03-24 20:22</span>
+                        </div>
+                        <span class="comment-tag">讨论</span>
+                        <p class="comment-text">有没有人和我一样觉得《真探》第四季的女主角其实很有魅力？那种冷峻中的细腻太戳我了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 167</span><span>💬 14</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">美</div>
+                            <span class="nickname">美剧狂热粉</span>
+                            <span class="comment-date">2026-03-24 15:33</span>
+                        </div>
+                        <span class="comment-tag">热门</span>
+                        <p class="comment-text">Netflix那部新出的科幻剧我已经连刷八集了，根本停不下来，推荐！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 1023</span><span>💬 45</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">乔</div>
+                            <span class="nickname">乔伊啥都不懂</span>
+                            <span class="comment-date">2026-03-24 11:09</span>
+                        </div>
+                        <span class="comment-tag">吐槽</span>
+                        <p class="comment-text">怎么有的人能吹《公寓大楼》新一季搞笑，我觉得完全没前两季那种灵光了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 86</span><span>💬 7</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">谷</div>
+                            <span class="nickname">谷底翻身</span>
+                            <span class="comment-date">2026-03-23 22:41</span>
+                        </div>
+                        <span class="comment-tag">精彩</span>
+                        <p class="comment-text">《布里奇顿》的服化道真的是视觉享受，每一帧都想截图保存！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 502</span><span>💬 11</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">路</div>
+                            <span class="nickname">路人甲</span>
+                            <span class="comment-date">2026-03-23 19:27</span>
+                        </div>
+                        <span class="comment-tag">讨论</span>
+                        <p class="comment-text">字幕组辛苦了！双语字幕真的太良心了，追剧学英语一举两得。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 721</span><span>💬 16</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">蓝</div>
+                            <span class="nickname">蓝色雨</span>
+                            <span class="comment-date">2026-03-23 14:52</span>
+                        </div>
+                        <span class="comment-tag">催更</span>
+                        <p class="comment-text">黄石最后一季到底怎么还不更新啊，谁能告诉我达顿家到底能不能保住农场！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 316</span><span>💬 6</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">岩</div>
+                            <span class="nickname">岩烧店</span>
+                            <span class="comment-date">2026-03-22 21:14</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">站内剧集分类做得很细，想找什么类型很快就能定位到，搜索体验很棒。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 142</span><span>💬 3</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">欧</div>
+                            <span class="nickname">欧皇附体</span>
+                            <span class="comment-date">2026-03-22 18:03</span>
+                        </div>
+                        <span class="comment-tag">热门</span>
+                        <p class="comment-text">我赌五毛《龙之家族》黑党会赢得血流成河！不对，这好像原著写好了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 231</span><span>💬 18</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">夜</div>
+                            <span class="nickname">熬夜冠军</span>
+                            <span class="comment-date">2026-03-21 23:58</span>
+                        </div>
+                        <span class="comment-tag">热议</span>
+                        <p class="comment-text">两三点还在刷美剧的夜猫子集合🖐️ 这站投屏功能好用，躺着看美滋滋。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 389</span><span>💬 9</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">小</div>
+                            <span class="nickname">小白爱看剧</span>
+                            <span class="comment-date">2026-03-21 20:35</span>
+                        </div>
+                        <span class="comment-tag">观点</span>
+                        <p class="comment-text">为啥每部新剧弹幕都在刷"原著党表示很满意"？原著党到底有多少人哈哈。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 98</span><span>💬 10</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">玛</div>
+                            <span class="nickname">玛卡巴卡</span>
+                            <span class="comment-date">2026-03-21 16:20</span>
+                        </div>
+                        <span class="comment-tag">精彩</span>
+                        <p class="comment-text">《真探》第四季那种极夜氛围感拉满了，冰冷镜头配上配乐，绝了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 274</span><span>💬 5</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">风</div>
+                            <span class="nickname">风中追风</span>
+                            <span class="comment-date">2026-03-20 22:12</span>
+                        </div>
+                        <span class="comment-tag">吐槽</span>
+                        <p class="comment-text">自从入了美剧坑，国内剧就追不动了，节奏太慢感觉像开了0.5倍速。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 618</span><span>💬 22</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">半</div>
+                            <span class="nickname">半盏清酒</span>
+                            <span class="comment-date">2026-03-20 14:30</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">看美剧多年，终于找到个更新又全又稳的网站，路转粉了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 1136</span><span>💬 28</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">迷</div>
+                            <span class="nickname">迷雾剧场</span>
+                            <span class="comment-date">2026-03-19 19:26</span>
+                        </div>
+                        <span class="comment-tag">讨论</span>
+                        <p class="comment-text">推荐大家都去看看《黄石》前传《1883》，比正传还好哭！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 448</span><span>💬 19</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">草</div>
+                            <span class="nickname">草莓养乐多</span>
+                            <span class="comment-date">2026-03-19 11:05</span>
+                        </div>
+                        <span class="comment-tag">催更</span>
+                        <p class="comment-text">HBO新剧《猩红天空》第二集结尾挖坑太大了，求求快点更新！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 155</span><span>💬 4</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">北</div>
+                            <span class="nickname">北极熊</span>
+                            <span class="comment-date">2026-03-18 21:44</span>
+                        </div>
+                        <span class="comment-tag">理性</span>
+                        <p class="comment-text">有些剧希望版权方能注意翻译质量，个别专有名词和网络译名不太统一。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 89</span><span>💬 6</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">喵</div>
+                            <span class="nickname">喵星人</span>
+                            <span class="comment-date">2026-03-18 15:58</span>
+                        </div>
+                        <span class="comment-tag">热议</span>
+                        <p class="comment-text">求推荐类似《怪奇物语》的小队冒险剧！在线等，很急！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 223</span><span>💬 15</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">昊</div>
+                            <span class="nickname">昊天至尊</span>
+                            <span class="comment-date">2026-03-17 22:35</span>
+                        </div>
+                        <span class="comment-tag">观点</span>
+                        <p class="comment-text">说实话，美剧的编剧水平断层式领先，每五分钟一个钩子让人没法弃剧。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 783</span><span>💬 26</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">尼</div>
+                            <span class="nickname">尼莫</span>
+                            <span class="comment-date">2026-03-17 12:42</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">第一次用这个网站，体验感超过预期，续费等出包年会员选项就充！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 195</span><span>💬 13</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">云</div>
+                            <span class="nickname">云玩家</span>
+                            <span class="comment-date">2026-03-16 19:20</span>
+                        </div>
+                        <span class="comment-tag">讨论</span>
+                        <p class="comment-text">《继承之战》导演的新科幻项目，怎么看都是年度必追，Mark一下。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 342</span><span>💬 7</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">糖</div>
+                            <span class="nickname">糖果盒</span>
+                            <span class="comment-date">2026-03-16 13:08</span>
+                        </div>
+                        <span class="comment-tag">热门</span>
+                        <p class="comment-text">iPad上下载好离线看真的方便，地铁上追剧时间过得太快了！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 267</span><span>💬 7</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">九</div>
+                            <span class="nickname">九筒先生</span>
+                            <span class="comment-date">2026-03-15 18:26</span>
+                        </div>
+                        <span class="comment-tag">催更</span>
+                        <p class="comment-text">为了《风骚律师》会员都开了两季了，啥时候出大结局啊啊啊！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 712</span><span>💬 20</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">白</div>
+                            <span class="nickname">白夜行</span>
+                            <span class="comment-date">2026-03-15 09:17</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">界面设计看着舒服，没有乱七八糟的广告，这种简约风太爱了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 189</span><span>💬 4</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">佐</div>
+                            <span class="nickname">佐藤小可爱</span>
+                            <span class="comment-date">2026-03-14 20:12</span>
+                        </div>
+                        <span class="comment-tag">热议</span>
+                        <p class="comment-text">有人看过《1883》吗？那才是真正的西部史诗！正传黄石反而靠边站了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 443</span><span>💬 17</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">临</div>
+                            <span class="nickname">临时工</span>
+                            <span class="comment-date">2026-03-14 15:33</span>
+                        </div>
+                        <span class="comment-tag">吐槽</span>
+                        <p class="comment-text">为什么有人能接受一周一更啊？攒两个月一次性看完不比追着等舒服？</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 378</span><span>💬 21</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">南</div>
+                            <span class="nickname">南枫</span>
+                            <span class="comment-date">2026-03-13 18:45</span>
+                        </div>
+                        <span class="comment-tag">理性</span>
+                        <p class="comment-text">美剧的"导演剪辑版"和电视台版区别很大，希望平台能标注一下版本。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 64</span><span>💬 3</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">小</div>
+                            <span class="nickname">小丸子</span>
+                            <span class="comment-date">2026-03-13 10:24</span>
+                        </div>
+                        <span class="comment-tag">热门</span>
+                        <p class="comment-text">看《布}里奇顿》全程嘴角上扬，少女心爆棚！坐等下一季！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 520</span><span>💬 12</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">火</div>
+                            <span class="nickname">火星朋友</span>
+                            <span class="comment-date">2026-03-12 22:19</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">这个网站的画质选项里有"原画"模式，真的跟下载的蓝光一样清晰！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 356</span><span>💬 8</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">青</div>
+                            <span class="nickname">青柠</span>
+                            <span class="comment-date">2026-03-12 08:56</span>
+                        </div>
+                        <span class="comment-tag">催更</span>
+                        <p class="comment-text">《公寓大楼》的三人组真是化学反应拉满，新一季赶紧吧！！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 149</span><span>💬 5</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">阿</div>
+                            <span class="nickname">阿飞</span>
+                            <span class="comment-date">2026-03-11 20:36</span>
+                        </div>
+                        <span class="comment-tag">讨论</span>
+                        <p class="comment-text">美剧的服装设计真的值得单独吹一吹，每一套都想get同款！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 204</span><span>💬 6</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">影</div>
+                            <span class="nickname">影迷小王</span>
+                            <span class="comment-date">2026-03-11 14:03</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">从另一家影视站转过来的，这里更新速度和字幕质量简直碾压。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 623</span><span>💬 14</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">山</div>
+                            <span class="nickname">山河故人</span>
+                            <span class="comment-date">2026-03-10 19:27</span>
+                        </div>
+                        <span class="comment-tag">理性</span>
+                        <p class="comment-text">有些剧的宣传海报做得太剧透了，建议平台对关键剧集的海报做雾化处理。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 77</span><span>💬 2</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">兔</div>
+                            <span class="nickname">兔斯基</span>
+                            <span class="comment-date">2026-03-10 11:46</span>
+                        </div>
+                        <span class="comment-tag">观点</span>
+                        <p class="comment-text">流媒体时代，周更反而变成了一种"仪式感"，每周固定时间和网友一起看剧聊剧，感觉挺棒的。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 548</span><span>💬 11</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">木</div>
+                            <span class="nickname">木子黎</span>
+                            <span class="comment-date">2026-03-09 18:11</span>
+                        </div>
+                        <span class="comment-tag">热议</span>
+                        <p class="comment-text">HBO真是被《龙之家族》带回巅峰了，期待后面的项目。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 289</span><span>💬 9</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">罗</div>
+                            <span class="nickname">罗小黑</span>
+                            <span class="comment-date">2026-03-09 08:34</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">网站响应速度真快，手机4G都能秒开1080p，技术能力在线。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 462</span><span>💬 7</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">达</div>
+                            <span class="nickname">达芬奇</span>
+                            <span class="comment-date">2026-03-08 22:53</span>
+                        </div>
+                        <span class="comment-tag">催更</span>
+                        <p class="comment-text">啥时候能上《人生切割术》第三季啊，办公室的坑太深了！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 334</span><span>💬 8</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">芙</div>
+                            <span class="nickname">芙蕾雅</span>
+                            <span class="comment-date">2026-03-08 13:27</span>
+                        </div>
+                        <span class="comment-tag">讨论</span>
+                        <p class="comment-text">看完《布里奇顿》第四季直接陷进去了，谁懂那种又甜又虐的交错感啊！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 705</span><span>💬 19</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">瓦</div>
+                            <span class="nickname">瓦力</span>
+                            <span class="comment-date">2026-03-07 20:31</span>
+                        </div>
+                        <span class="comment-tag">热门</span>
+                        <p class="comment-text">这个站的推荐算法挺准的，昨天随便点了部剧，完全是我喜欢的类型！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 287</span><span>💬 6</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">夏</div>
+                            <span class="nickname">夏天的冰</span>
+                            <span class="comment-date">2026-03-07 12:09</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">希望平台能一直做下去，真是美剧爱好者的天堂！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 1086</span><span>💬 22</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">艾</div>
+                            <span class="nickname">艾米丽</span>
+                            <span class="comment-date">2026-03-06 17:42</span>
+                        </div>
+                        <span class="comment-tag">讨论</span>
+                        <p class="comment-text">有人一起讨论结局吗？《真探》最后那个镜头到底隐喻了什么？我翻来覆去睡不着。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 192</span><span>💬 13</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">唐</div>
+                            <span class="nickname">唐吉诃德</span>
+                            <span class="comment-date">2026-03-06 09:58</span>
+                        </div>
+                        <span class="comment-tag">观点</span>
+                        <p class="comment-text">周更的好处就是能让好剧被充分讨论，不像一次性放出，看完就忘了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 231</span><span>💬 7</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">铁</div>
+                            <span class="nickname">铁锈</span>
+                            <span class="comment-date">2026-03-05 15:22</span>
+                        </div>
+                        <span class="comment-tag">催更</span>
+                        <p class="comment-text">强烈要求把《办公室》高清重制版也放进来，每年都要重温一遍！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 134</span><span>💬 4</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">书</div>
+                            <span class="nickname">书虫</span>
+                            <span class="comment-date">2026-03-05 08:14</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">字幕有双语对照，对我这种学英语的人太友好了，爱了爱了。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 517</span><span>💬 10</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">漫</div>
+                            <span class="nickname">漫游者</span>
+                            <span class="comment-date">2026-03-04 19:03</span>
+                        </div>
+                        <span class="comment-tag">热议</span>
+                        <p class="comment-text">这平台要是能集成IMDb评分筛选就好了，选剧效率直接翻倍。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 248</span><span>💬 9</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">冷</div>
+                            <span class="nickname">冷门君</span>
+                            <span class="comment-date">2026-03-04 11:24</span>
+                        </div>
+                        <span class="comment-tag">理性</span>
+                        <p class="comment-text">很多冷门英剧在这也能找到，这点太惊喜了，希望继续保持！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 163</span><span>💬 5</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">繁</div>
+                            <span class="nickname">繁星</span>
+                            <span class="comment-date">2026-03-03 18:51</span>
+                        </div>
+                        <span class="comment-tag">好评</span>
+                        <p class="comment-text">后台记录很贴心地显示了我追到哪一集，多设备切换不要太方便。</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 397</span><span>💬 8</span></div>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <div class="avatar">海</div>
+                            <span class="nickname">海边等雨</span>
+                            <span class="comment-date">2026-03-03 09:36</span>
+                        </div>
+                        <span class="comment-tag">催更</span>
+                        <p class="comment-text">《风骚律师》的电影版能不能安排一下？索尔·古德曼的故事还要继续！</p>
+                        <div class="comment-actions"><span>回复</span><span>👍 286</span><span>💬 6</span></div>
+                    </div>
+                    <div class="load-more">↓ 向下滑动查看更多留言</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 页脚版权 ===== -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>© 2026 美剧天堂官网 www.meijutt.com 版权所有</p>
+            <p class="copyright">本站所有视频资源均来自互联网，仅供网友学习交流使用，请勿用于商业用途。若侵犯到您的权益，请通过留言联系我们删除侵权内容。</p>
+        </div>
+    </footer>
+    <!-- 返回顶部按钮 -->
+    <div class="back-top" id="backTop">↑</div>
+    <!-- ===== JSON-LD 结构化数据 ===== -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [{
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "美剧通常为什么每周只更新一集？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "美剧采用边拍边播模式，制作团队根据观众反馈调整剧本；周更可维持话题热度；单集制作成本极高需要精雕细琢；订阅平台通过周更降低用户流失率；美国观众长期养成每周固定时间收看的习惯。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "为什么美剧会有季中休息？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "季中休息通常安排在12月到1月，因为圣诞和新年假期收视率下降；制作团队利用冬歇期加紧拍摄后续集数；冬季是颁奖礼密集期，电视台用旧剧填补时段；季中休息延长剧集生命周期；观众转向综艺真人秀，电视台顺势推出特别节目。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "美剧和英剧在制作模式上有哪些核心区别？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "美剧通常一季22集（流媒体8-10集），英剧仅6-8集；美剧以商业化和娱乐性为导向，英剧更偏作者表达；美剧边写边拍受观众反馈影响，英剧完整剧本后开拍；美剧资金规模大，英剧倾向于精良剧本与表演；美剧全球发行，英剧常被改编成美剧。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "为什么很多优质美剧会被取消续订？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "核心是商业回报：收视率下滑或播放量未达标即取消；制作成本暴涨使边际利润压缩；版权和平台战略调整导致项目被裁撤；演员合同到期且续约谈不拢；平台将资金倾斜到更有爆款相的新IP。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "美剧的开放式结局是创作策略还是无奈选择？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "开放式结局是为了留出续订空间；编剧团队主动设计开放式收束以激发讨论；部分剧集被临时取消导致悬念无法展开被迫收拢；流媒体平台激增后用开放式结局暗示连续剧宇宙可能；从艺术表达看留白是美学追求。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "为什么美剧普遍比国产剧节奏更快？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "美剧按集创作故事，每集末尾需制造悬念钩子；编剧体系成熟，遵循三分钟一个小高潮的反转法则；试播集必须抓牢观众否则会被砍；流媒体将刷剧习惯纳入考量；欧美观众习惯于开局即扣题的叙事。"
+                }
+            }]
+        }, {
+            "@type": "VideoObject",
+            "name": "美剧天堂精选视频",
+            "description": "本周精选美剧推荐，包含最后生还者、龙之家族、真探、公寓大楼、黄石、布里奇顿等热门剧集。",
+            "thumbnailUrl": "https://img.meijutt.com/og-default.jpg",
+            "uploadDate": "2026-03-25T12:00:00+08:00",
+            "publisher": {
+                "@type": "Organization",
+                "name": "美剧天堂"
+            }
+        }, {
+            "@type": "Article",
+            "name": "美剧天堂相关资讯",
+            "description": "美剧行业动态、幕后花絮与深度报道。",
+            "datePublished": "2026-03-18T10:00:00+08:00",
+            "publisher": {
+                "@type": "Organization",
+                "name": "美剧天堂"
+            }
+        }]
+    }
+    </script>
+    <!-- ===== 自定义脚本 ===== -->
+    <script>
+        // 生成粒子背景
+        (function() {
+            var container = document.getElementById('particles');
+            var count = 30;
+            for (var i = 0; i < count; i++) {
+                var p = document.createElement('div');
+                p.className = 'particle';
+                var size = Math.random() * 6 + 2;
+                p.style.width = size + 'px';
+                p.style.height = size + 'px';
+                p.style.left = Math.random() * 100 + '%';
+                p.style.top = Math.random() * 100 + '%';
+                p.style.animationDelay = Math.random() * 8 + 's';
+                p.style.animationDuration = (Math.random() * 6 + 6) + 's';
+                container.appendChild(p);
+            }
+        })();
+        // FAQ手风琴交互
+        (function() {
+            var items = document.querySelectorAll('.faq-item');
+            items.forEach(function(item) {
+                var q = item.querySelector('.faq-question');
+                q.addEventListener('click', function() {
+                    var isActive = item.classList.contains('active');
+                    items.forEach(function(li) {
+                        li.classList.remove('active');
+                    });
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        })();
+        // 返回顶部
+        (function() {
+            var btn = document.getElementById('backTop');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 400) {
+                    btn.classList.add('show');
+                } else {
+                    btn.classList.remove('show');
+                }
+            });
+            btn.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        })();
+        // 页面加载完成后添加淡入动画
+        window.addEventListener('DOMContentLoaded', function() {
+            var els = document.querySelectorAll('.video-card, .advantage-card, .news-card');
+            els.forEach(function(el, i) {
+                el.style.opacity = 0;
+                el.style.transform = 'translateY(20px)';
+                setTimeout(function() {
+                    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    el.style.opacity = 1;
+                    el.style.transform = 'translateY(0)';
+                }, 60 * i);
+            });
+        });
+    </script>
+</body>
+</html>
